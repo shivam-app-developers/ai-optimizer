@@ -24,8 +24,8 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@types/node": "^22.9.0",
-    "vitest": "^4.1.8"
+    "@types/node": "^26.6.11",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=18"
